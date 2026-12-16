@@ -1,86 +1,198 @@
+# 🌐 SocioConnect – Social Media Web Application
 
-# Social Media Web App
+SocioConnect is a full-stack social media web application developed using the **MERN Stack** and **REST APIs**. The platform allows users to create accounts, share posts, interact with other users, manage their profiles, and build social connections.
 
-This project is a full-stack social media web application 🌐 that has been developed using the **MERN stack 🖥️** and **Rest API 🚀**, In this social media platform where you can share posts, like/unlike posts, Follow/Unfollow users and more.
+This project was developed as part of the **JOVAC Mini Project at GLA University**.
 
-## 🖥️ Technologies :
-  
- **Frontend:**
- 
-- **React Js**
-- **Material-Ui**
-- **CSS**
-- **React-Router-Dom**
-- **Redux**
+## 🚀 Features
 
-**Backend:**
+- User Registration and Login
+- JWT-Based Authentication
+- Create and Share Posts
+- Image Upload and Post Captions
+- Like and Unlike Posts
+- Follow and Unfollow Users
+- Suggested Users
+- Personalized News Feed
+- View Followers and Following
+- View and Edit User Profiles
+- Responsive User Interface
 
-- **Node JS**
-- **Express Js**
-- **MongoDB**
-- **Rest API**
-- **JWT Authentication**
+## 🛠️ Technology Stack
 
+### Frontend
 
-## 🚀 Features :
+- React.js
+- Material UI
+- Mantine UI
+- CSS
+- React Router DOM
+- Redux
 
-- SignUp/Register Page.
-- Login Page.
-- Share New Post.
-- Posts Include Text(Caption).
-- Like/Unlike Posts.
-- Suggested Users.
-- Follow/Unfollow Users.
-- View No Of Followers/Following Of User.
-- View Other Posts By Follow Users And React On That Posts.
-- Update/Edit Profile Page User Data.
+### Backend
 
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- REST APIs
+- JWT Authentication
 
-### **SignUp/Register Page**  :
+### Development Tools
 
-![SignUp](https://github.com/Faizan2911/Social-Media-Web-App-Mern-Stack-/assets/117813967/5b901509-12cc-4e6e-a4e7-ebc21b90a7f2)
+- Visual Studio Code
+- Git and GitHub
+- npm
+- MongoDB Atlas
 
-### **Login Page**  :
+## 🏗️ System Architecture
 
-![Login](https://github.com/Faizan2911/Social-Media-Web-App-Mern-Stack-/assets/117813967/4666edc8-5ae0-48b8-8570-9b16106d83ab)
+The application follows a client-server architecture:
 
+**React Frontend → Express REST APIs → MongoDB Database**
 
-### **Home Page :** 
- 
-![Home1](https://github.com/Faizan2911/Social-Media-Web-App-Mern-Stack-/assets/117813967/7ff2b394-b96d-4cba-8464-044ecda3076a)
+The frontend communicates with the backend through REST APIs. The backend handles authentication, business logic, user management, and database operations.
 
-![postShare](https://github.com/Faizan2911/Social-Media-Web-App-Mern-Stack-/assets/117813967/44eb4a60-a0fa-4d38-8991-a5dc405f2ee3)
+## 📂 Project Structure
 
-![Home2](https://github.com/Faizan2911/Social-Media-Web-App-Mern-Stack-/assets/117813967/04ab0731-3e2d-40f5-8177-be234366a563)
+- **client/** – React frontend application
+- **Server/** – Node.js and Express backend
+- **README.md** – Project documentation
+- **.gitignore** – Git ignored files configuration
 
-### **User Profile Page**  :
+## ⚙️ Prerequisites
 
-![profilePage](https://github.com/Faizan2911/Social-Media-Web-App-Mern-Stack-/assets/117813967/e4ced6cd-e05d-4a19-8cc2-c952e2c80f3b)
+Before running the application, ensure that the following are installed:
 
-![upateInfo](https://github.com/Faizan2911/Social-Media-Web-App-Mern-Stack-/assets/117813967/921938ac-e382-4ef5-b6dd-191b85bed1ca)
+- Node.js and npm
+- Git
+- Visual Studio Code
+- MongoDB or MongoDB Atlas account
 
-![pp2](https://github.com/Faizan2911/Social-Media-Web-App-Mern-Stack-/assets/117813967/6b2ad995-87f9-4698-ac58-7fc0baac81e1)
+## 💻 Installation and Setup
 
-![pp3](https://github.com/Faizan2911/Social-Media-Web-App-Mern-Stack-/assets/117813967/315caa30-0009-4c36-bd60-05ac97cb64d1)
+### 1. Clone the Repository
 
+```bash
+git clone https://github.com/varun2spark/JOVAC_Projects.git
+cd JOVAC_Projects
+```
 
+Navigate to the application directory if the project is inside a subfolder.
 
+### 2. Backend Setup
 
+Navigate to the backend directory:
 
-#### **What you need to run this application:**
+```bash
+cd Server
+```
 
- - Install NodeJs
- - MongoDB or MongoDB Atlas
- - Install Vs Code
- 
+Install the required dependencies:
 
-#### **How to run this application**
+```bash
+npm install
+```
 
-- Make sure MongoDB is running on your system or online.
-- Clone this repository
-- Open command line in the cloned folder,
-    - To install dependencies for frontend , run  `npm install` in `/client` folder.
-    - To run frontend type command `npm start` in `/client` folder.
-    - To install dependencies for backend, run  `npm install` in `/server` folder.
-    - To run backend type command `nodemon` in server folder.
-    
+Create a `.env` file inside the `Server` directory and configure the following environment variables:
+
+```env
+PORT=4000
+MONGO_DB=your_mongodb_connection_string
+JWT_KEY=your_secure_random_secret_key
+```
+
+Generate a secure JWT secret using:
+
+```bash
+node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
+```
+
+Start the backend server:
+
+```bash
+npm start
+```
+
+The backend will run at:
+
+http://localhost:4000
+
+### 3. Frontend Setup
+
+Open a new terminal from the application root directory:
+
+```bash
+cd client
+```
+
+Install the required dependencies:
+
+```bash
+npm install
+```
+
+Create a `.env` file inside the `client` directory:
+
+```env
+REACT_APP_PUBLIC_FOLDER=http://localhost:4000/images/
+```
+
+Start the frontend application:
+
+```bash
+npm start
+```
+
+The frontend will run at:
+
+http://localhost:3000
+
+**Note:** Both frontend and backend servers must be running simultaneously.
+
+## 🔐 Security
+
+- JWT-based user authentication
+- Environment variables for sensitive credentials
+- Server-side authentication and authorization
+- Password hashing
+- Secure database configuration
+
+Never commit `.env` files, database credentials, or JWT secret keys to GitHub.
+
+## 👥 Project Team
+
+| Team Member | Role |
+|---|---|
+| Varun Pal | Frontend Developer |
+| Nikhil Baghel | Backend Developer |
+| Satyesh Dwivedi | Project Leader, Testing and Presentation |
+
+## 🎓 Academic Information
+
+- **University:** GLA University
+- **Project Type:** JOVAC Mini Project
+- **Project Name:** SocioConnect
+- **Domain:** Full Stack Web Development
+- **Technology:** MERN Stack
+
+## 🔮 Future Enhancements
+
+- Real-time messaging
+- Real-time notifications
+- Comment system
+- Dark mode
+- Video sharing
+- Advanced user search
+- Cloud-based image storage
+- Production deployment
+
+## 🙏 Acknowledgements
+
+This project was developed for educational purposes as part of the JOVAC program at GLA University.
+
+The project builds upon the original open-source social media application by [Faizan2911](https://github.com/Faizan2911/Social-Media-Web-App-Mern-Stack-), with further configuration and development by our team.
+
+---
+
+**SocioConnect — Connect, Share and Interact.**
