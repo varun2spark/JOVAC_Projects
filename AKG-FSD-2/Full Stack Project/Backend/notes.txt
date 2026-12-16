@@ -1,3 +1,0 @@
-Files ko handle kais karte h : multer
-Cloud Connectivity : Imagekit
-Frontend & Backend Connectivity : cors (cross origin resource sharing)
